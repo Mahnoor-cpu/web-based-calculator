@@ -20,6 +20,12 @@ project-3/
 └── README.md       # Project documentation
 ```
 
+## Screenshots
+
+Add your calculator screenshots here:
+
+![Calculator Screenshot](./screenshots/calculator.png)
+
 ## How to Use
 
 1. Open `index.html` in your web browser
