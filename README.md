@@ -24,7 +24,8 @@ project-3/
 
 Add your calculator screenshots here:
 
-![Calculator Screenshot](./screenshots/calculator.png)
+<img width="526" height="760" alt="calculator" src="https://github.com/user-attachments/assets/c25bee87-d43e-467d-b8b1-198ef8fb093c" />
+
 
 ## How to Use
 
